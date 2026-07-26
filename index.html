@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kela Lin | Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af', // Deep Blue
+                        secondary: '#3b82f6', // Lighter Blue
+                        dark: '#1e293b', // Slate 800
+                        light: '#f8fafc', // Slate 50
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-light text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary">Kela Lin</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-primary transition">About</a>
+                    <a href="#skills" class="text-gray-600 hover:text-primary transition">Competencies</a>
+                    <a href="#experience" class="text-gray-600 hover:text-primary transition">Experience</a>
+                    <a href="#education" class="text-gray-600 hover:text-primary transition">Education</a>
+                    <a href="#contact" class="px-4 py-2 bg-primary text-white rounded-md hover:bg-blue-800 transition">Contact Me</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
+            <a href="#about" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">About</a>
+            <a href="#skills" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">Competencies</a>
+            <a href="#experience" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">Experience</a>
+            <a href="#education" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">Education</a>
+            <a href="#contact" class="block px-4 py-3 text-sm text-primary font-bold hover:bg-gray-50">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-blue-50 to-white px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between fade-in">
+            <div class="md:w-3/5 mb-10 md:mb-0">
+                <h2 class="text-sm font-bold text-secondary tracking-widest uppercase mb-2">Bilingual Professional (English / Mandarin)</h2>
+                <h1 class="text-5xl md:text-6xl font-bold text-dark leading-tight mb-6">
+                    Bridging <span class="text-primary">Strategy</span>, <span class="text-primary">Technology</span>, and <span class="text-primary">Customer Success</span>.
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-2xl">
+                    Results-driven leader with 6+ years of experience managing enterprise client relationships, orchestrating solution delivery, and driving multi-channel digital transformations. I turn complex business needs into actionable, data-led strategies.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="px-6 py-3 bg-primary text-white font-semibold rounded-lg shadow-md hover:bg-blue-800 transition duration-300">Let's Connect</a>
+                    <a href="https://www.linkedin.com/in/kelalin" target="_blank" class="px-6 py-3 bg-white border border-gray-300 text-gray-700 font-semibold rounded-lg shadow-sm hover:bg-gray-50 transition duration-300 flex items-center">
+                        <i class="fab fa-linkedin text-blue-600 mr-2"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <!-- Placeholder for Profile Picture -->
+                <div class="w-72 h-72 rounded-full bg-gray-200 border-4 border-white shadow-xl flex items-center justify-center overflow-hidden">
+                    <i class="fas fa-user-tie text-6xl text-gray-400"></i>
+                    <!-- Replace with your actual photo: <img src="your-photo-url.jpg" class="w-full h-full object-cover" alt="Kela Lin"> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Competencies Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">Transferable Skills & Expertise</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">My diverse background allows me to adapt quickly and bring value across multiple domains, from high-level project governance to hands-on technical integrations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Skill 1 -->
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition duration-300 border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Project & Product Mgmt</h3>
+                    <p class="text-gray-600 text-sm mb-4">End-to-end lifecycle management, Agile/Waterfall methodologies, £2M+ budget management, UAT/QA, and cross-functional leadership.</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition duration-300 border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Customer Success & AM</h3>
+                    <p class="text-gray-600 text-sm mb-4">Managing enterprise accounts, leading discovery workshops, strategic partnership building, and maximizing client retention & adoption.</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition duration-300 border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm mb-4">GTM strategy, multi-channel campaigns, KPI dashboards, influencer partnerships, and data-led optimizations.</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition duration-300 border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">Technical Systems</h3>
+                    <p class="text-gray-600 text-sm mb-4">CRM/ERP implementation (Salesforce/HubSpot), SQL, GA4, Power Automate, API integration, Jira, and Confluence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-dark mb-4">Professional Experience</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+
+            <div class="relative border-l-2 border-gray-200 ml-3 md:ml-6 space-y-12">
+                
+                <!-- Job 1 -->
+                <div class="relative pl-8 md:pl-0">
+                    <div class="md:flex items-start md:space-x-8">
+                        <div class="hidden md:block w-32 flex-shrink-0 text-right mt-1">
+                            <span class="text-sm font-bold text-primary">Jun 2026 - Present</span>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] md:left-[120px] top-2 border-4 border-white"></div>
+                        <div class="md:w-full bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                            <div class="md:hidden mb-2">
+                                <span class="text-sm font-bold text-primary">Jun 2026 - Present</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">Co-Founder</h3>
+                            <h4 class="text-md text-gray-500 font-semibold mb-4">Web2Apps</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                                <li>Co-founded a SaaS product converting websites into mobile apps, leading go-to-market planning and market entry strategy.</li>
+                                <li>Built a structured product testing programme to validate the offering with early users.</li>
+                                <li>Wrote demo video scripts and ran A/B tests on creative aimed at enterprise and corporate buyers.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative pl-8 md:pl-0">
+                    <div class="md:flex items-start md:space-x-8">
+                        <div class="hidden md:block w-32 flex-shrink-0 text-right mt-1">
+                            <span class="text-sm font-bold text-primary">Oct 2024 - Jan 2026</span>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] md:left-[120px] top-2 border-4 border-white"></div>
+                        <div class="md:w-full bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                            <div class="md:hidden mb-2">
+                                <span class="text-sm font-bold text-primary">Oct 2024 - Jan 2026</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">Project & Product Manager <span class="text-sm font-normal text-gray-500">(Marketing & eCommerce)</span></h3>
+                            <h4 class="text-md text-gray-500 font-semibold mb-4">Zap | United Kingdom</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                                <li>Led multi-channel marketing and digital transformation for a retail beauty brand, driving a 71% increase in active user engagement and 50% rise in returning users.</li>
+                                <li>Owned relationships with 60+ business partners/influencers and delivered project launch 10% under budget.</li>
+                                <li>Partnered with engineering and product teams to integrate physical POS hardware with cloud eCommerce (Shopify) and implement AI-driven recommendation engines.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative pl-8 md:pl-0">
+                    <div class="md:flex items-start md:space-x-8">
+                        <div class="hidden md:block w-32 flex-shrink-0 text-right mt-1">
+                            <span class="text-sm font-bold text-primary">Jul 2024 - Jul 2025</span>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] md:left-[120px] top-2 border-4 border-white"></div>
+                        <div class="md:w-full bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                            <div class="md:hidden mb-2">
+                                <span class="text-sm font-bold text-primary">Jul 2024 - Jul 2025</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">AI Writing Evaluator</h3>
+                            <h4 class="text-md text-gray-500 font-semibold mb-4">Outlier | US (Remote)</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                                <li>Evaluated and refined generative AI model outputs against structured QA frameworks.</li>
+                                <li>Collaborated directly with data and R&D teams to ensure product outputs met strict user demands and quality standards.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="relative pl-8 md:pl-0">
+                    <div class="md:flex items-start md:space-x-8">
+                        <div class="hidden md:block w-32 flex-shrink-0 text-right mt-1">
+                            <span class="text-sm font-bold text-primary">Nov 2021 - Mar 2024</span>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] md:left-[120px] top-2 border-4 border-white"></div>
+                        <div class="md:w-full bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                            <div class="md:hidden mb-2">
+                                <span class="text-sm font-bold text-primary">Nov 2021 - Mar 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">System Project / Programme Manager</h3>
+                            <h4 class="text-md text-gray-500 font-semibold mb-4">Walsin Lihwa Corporation | Taiwan</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                                <li>Directed a £2M cross-departmental business process re-engineering programme (ERP, MES, CRM, i-SCM) aligning 30+ stakeholders.</li>
+                                <li>Owned end-to-end customer success for 10 key enterprise accounts, cutting procurement response times by 40% and improving sales response speed from 3 days to real-time.</li>
+                                <li>Established a central PMO using Power Automate, reducing manual approval times and defining API content to minimize integration errors.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="relative pl-8 md:pl-0">
+                    <div class="md:flex items-start md:space-x-8">
+                        <div class="hidden md:block w-32 flex-shrink-0 text-right mt-1">
+                            <span class="text-sm font-bold text-primary">Feb 2020 - Aug 2021</span>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] md:left-[120px] top-2 border-4 border-white"></div>
+                        <div class="md:w-full bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                            <div class="md:hidden mb-2">
+                                <span class="text-sm font-bold text-primary">Feb 2020 - Aug 2021</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">Strategic Marketing Coordinator</h3>
+                            <h4 class="text-md text-gray-500 font-semibold mb-4">National Kaohsiung Centre for the Arts | Taiwan</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-2">
+                                <li>Managed CRM workflows and transitioned programming to virtual events reaching 20,000+ attendees.</li>
+                                <li>Built partnerships with 20+ external organizations, growing customer engagement by 60%.</li>
+                                <li>Executed 25+ brand and performance campaigns annually, driving ticket sales and reversing underperforming programme trends for a 60% box office increase.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certs Section -->
+    <section id="education" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Education -->
+                <div>
+                    <h2 class="text-2xl font-bold text-dark mb-6 flex items-center">
+                        <i class="fas fa-graduation-cap text-primary mr-3"></i> Education
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="p-5 bg-gray-50 rounded-lg border border-gray-100">
+                            <h3 class="font-bold text-lg text-dark">MSc Marketing</h3>
+                            <p class="text-gray-600">Nottingham Trent University, UK</p>
+                            <p class="text-sm text-gray-500 mt-1">2018 - 2019</p>
+                        </div>
+                        <div class="p-5 bg-gray-50 rounded-lg border border-gray-100">
+                            <h3 class="font-bold text-lg text-dark">BSc Management Science</h3>
+                            <p class="text-gray-600">Tamkang University, Taiwan</p>
+                            <p class="text-sm text-gray-500 mt-1">2014 - 2018</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Certifications -->
+                <div>
+                    <h2 class="text-2xl font-bold text-dark mb-6 flex items-center">
+                        <i class="fas fa-certificate text-primary mr-3"></i> Certifications & Training
+                    </h2>
+                    <div class="space-y-4 text-gray-700">
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-semibold">Certified Business Analysis Professional (CBAP) Training</p>
+                                <p class="text-sm text-gray-500">Starweaver (2026)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-semibold">Google Agile Project Management Professional Certificate</p>
+                                <p class="text-sm text-gray-500">Google (2026)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-semibold">Transformational Leadership in Practice (Level 7)</p>
+                                <p class="text-sm text-gray-500">(2019)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="py-16 bg-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Collaborate?</h2>
+            <p class="text-gray-300 mb-8 max-w-xl mx-auto">Whether you're looking for an experienced Project Manager, an Account Management professional, or a Strategic Marketer, I bring a wealth of transferable skills to the table.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-12">
+                <a href="mailto:kelalin85@gmail.com" class="flex items-center text-lg hover:text-secondary transition">
+                    <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-envelope text-primary"></i>
+                    </div>
+                    kelalin85@gmail.com
+                </a>
+                <a href="tel:+886935681842" class="flex items-center text-lg hover:text-secondary transition">
+                    <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-phone text-primary"></i>
+                    </div>
+                    0935 681 842 (Taiwan)
+                </a>
+                <a href="https://www.linkedin.com/in/kelalin" target="_blank" class="flex items-center text-lg hover:text-secondary transition">
+                    <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center mr-3">
+                        <i class="fab fa-linkedin-in text-primary"></i>
+                    </div>
+                    LinkedIn Profile
+                </a>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-gray-400 flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2026 Kela Lin. All rights reserved.</p>
+                <p class="mt-4 md:mt-0">Based in Kaohsiung, Taiwan (Open to Taipei & Global Opportunities)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
